@@ -3,7 +3,6 @@
 /public/storage
 /storage/*.key
 /vendor
-.env
 .env.backup
 .phpunit.result.cache
 docker-compose.override.yml
@@ -12,7 +11,6 @@ Homestead.yaml
 npm-debug.log
 yarn-error.log
 /.idea
-/.vscode
 .DS_Store
 .DS_Store/*
 /.DS_Store
@@ -31,3 +29,4 @@ storage/media-library/
 
 /public/file/service-account-file.json
 /database/seeders/PaymentGatewayDataTableSeeder.php
+config.bat
